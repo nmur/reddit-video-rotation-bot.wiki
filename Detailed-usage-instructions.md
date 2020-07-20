@@ -25,3 +25,5 @@ The supported list of rotational parameters are:
 The currently supported media hosts are:
 * v.redd.it
 * gfycat.com
+
+Videos in NSFW posts are currently not supported, as a NSFW media host hasn't been implemented yet.
