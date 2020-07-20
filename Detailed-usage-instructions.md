@@ -28,4 +28,4 @@ The currently supported media hosts are:
 
 Videos in NSFW posts are currently not supported, as a NSFW media host hasn't been implemented yet.
 
-Videos are currently limited to 60 seconds (Gfycat-imposed limited)
+Videos are currently limited to 60 seconds (Gfycat limit)
