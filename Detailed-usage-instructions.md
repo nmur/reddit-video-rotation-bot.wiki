@@ -18,3 +18,10 @@ The supported list of rotational parameters are:
 | left             | 90° counter-clockwise|
 | 90               | 90° counter-clockwise|
 | 180              | 180°                 |
+
+
+***
+
+The currently supported media hosts are:
+* v.redd.it
+* gfycat.com
